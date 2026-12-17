@@ -1391,7 +1391,7 @@
    Narrow mobile table usability
    ========================================================= */
 
-@media (max-width: 380px) {
+@media (max-width: 520px) {
     .breakdown-table th:first-child {
         position: static;
 
