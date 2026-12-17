@@ -1,0 +1,111 @@
+:root {
+    --background: #101d19;
+    --background-secondary: #192c25;
+    --preview-background: #213d32;
+
+    --gold: #d8b675;
+    --gold-light: #f0d69e;
+    --gold-muted: #ad915e;
+
+    --parchment: #f2ebdd;
+    --parchment-dark: #e8decb;
+    --parchment-border: #cfbea0;
+
+    --ink: #282d28;
+    --ink-muted: #625e53;
+
+    --text-light: #f5eddd;
+    --text-muted: #b8c5b9;
+
+    --success: #285b40;
+    --success-background: #dce9db;
+
+    --danger: #923e35;
+    --danger-background: #f0dcd5;
+
+    --warning: #815511;
+    --warning-background: #f1e3bf;
+
+    --neutral: #62645f;
+    --neutral-background: #e4e3dc;
+
+    --font-heading: Georgia, 'Times New Roman', serif;
+    --font-body: 'Segoe UI', Arial, sans-serif;
+
+    --panel-radius: 12px;
+
+    --panel-shadow:
+        0 16px 36px rgb(0 0 0 / 18%),
+        0 2px 4px rgb(0 0 0 / 10%);
+
+    font-family: var(--font-body);
+
+    color: var(--text-light);
+
+    background-color: var(--background);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    min-width: 320px;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 0%,
+            rgb(66 102 80 / 32%),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 95% 90%,
+            rgb(94 78 45 / 15%),
+            transparent 50%
+        ),
+        var(--background);
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd {
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+::selection {
+    background-color: var(--gold);
+    color: var(--background);
+}
