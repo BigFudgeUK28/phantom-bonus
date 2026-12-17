@@ -1,5 +1,7 @@
 # The Phantom +8
 
+[![Test and deploy](https://github.com/BigFudgeUK28/phantom-bonus/actions/workflows/deploy.yaml/badge.svg)](https://github.com/BigFudgeUK28/phantom-bonus/actions/workflows/deploy.yaml)
+
 An interactive RPG party rating simulator demonstrating how a bonus
 cap can conceal a calculation defect.
 
